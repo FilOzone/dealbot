@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.15.1](https://github.com/FilOzone/dealbot/compare/backend-v1.15.0...backend-v1.15.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update Axios to pick up patched follow-redirects ([#781](https://github.com/FilOzone/dealbot/issues/781)) ([002a842](https://github.com/FilOzone/dealbot/commit/002a842a0dee6ce8ae483b2a4661f860bb49bbcd))
+
+
+### Miscellaneous
+
+* **deps:** update Nest Axios adapter to 12.0.2 ([#742](https://github.com/FilOzone/dealbot/issues/742)) ([84dff40](https://github.com/FilOzone/dealbot/commit/84dff4029d37d810234d815141fbddced3a8169c))
+* **deps:** update nestjs-pino to 5.3.2 ([#744](https://github.com/FilOzone/dealbot/issues/744)) ([270afcf](https://github.com/FilOzone/dealbot/commit/270afcfd2b793a37d2e35cbc9f717798aad12434))
+
 ## [1.15.0](https://github.com/FilOzone/dealbot/compare/backend-v1.14.2...backend-v1.15.0) (2026-12-01)
 
 
