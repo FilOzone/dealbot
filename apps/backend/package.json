@@ -31,7 +31,7 @@
   "dependencies": {
     "@clickhouse/client": "^1.24.1",
     "@filoz/synapse-core": "0.10.3",
-    "@filoz/synapse-sdk": "2.0.2",
+    "@filoz/synapse-sdk": "3.1.0",
     "@ipld/car": "^5.4.7",
     "@ipld/dag-pb": "^4.2.0",
     "@nestjs/axios": "^12.0.1",
@@ -50,7 +50,7 @@
     "class-validator": "^0.14.3",
     "cors": "^2.8.6",
     "cron": "4.4.0",
-    "filecoin-pin": "2.2.1",
+    "filecoin-pin": "https://pkg.pr.new/filecoin-pin@687f90a37e44839fb2010fa4a5627ed1dd77deff",
     "helmet": "^8.3.0",
     "joi": "^18.2.9",
     "multiformats": "^14.0.5",
@@ -64,7 +64,7 @@
     "rxjs": "^7.8.2",
     "typeorm": "^0.3.28",
     "undici": "^7.21.0",
-    "viem": "^2.57.7"
+    "viem": "^2.58.0"
   },
   "devDependencies": {
     "@biomejs/biome": "catalog:",
