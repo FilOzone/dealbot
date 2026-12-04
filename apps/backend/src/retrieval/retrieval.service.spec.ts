@@ -785,6 +785,17 @@ describe("RetrievalService DB/provider drift", () => {
     expect(walletAddressCall?.params).toEqual({ walletAddress: "0x123" });
   });
 
+  it("selectRandomSuccessfulDealForProvider excludes deals written in the last 10 minutes", async () => {
+    const { qb, calls } = createMockQueryBuilder();
+    const svc = (await createServiceWithQb(qb)) as unknown as {
+      selectRandomSuccessfulDealForProvider: (spAddress: string, network: Network) => Promise<Deal | null>;
+    };
+
+    await svc.selectRandomSuccessfulDealForProvider("0xSP", "calibration");
+
+    expect(calls.map((c) => c.clause)).toContain("deal.updated_at < NOW() - INTERVAL '10 minutes'");
+  });
+
   it("selectRandomSuccessfulDealForProvider orders by prior ipfs_pin retrieval count before random tiebreak", async () => {
     const { qb, orderByCalls } = createMockQueryBuilder();
     const svc = (await createServiceWithQb(qb)) as unknown as {
