@@ -49,7 +49,7 @@ Dealbot randomly selects **one** piece per SP for each scheduled retrieval job. 
 - Only pieces from "data storage" check deals with overall status **success** (saved in the DB as `DEAL_CREATED`).
 - Only pieces with IPNI metadata enabled and a root CID.
 - Only pieces of size `RANDOM_PIECE_SIZES` (matched against `metadata.ipfs_pin.originalSize`).
-- Only pieces from deals completed at least 10 minutes ago.
+- Only pieces from deals not modified in the last 10 minutes.
 
 Source: [`retrieval.service.ts` (`selectRandomDealsForRetrieval`)](../../apps/backend/src/retrieval/retrieval.service.ts#L318)
 
