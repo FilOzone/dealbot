@@ -66,7 +66,7 @@ export class RetrievalService {
       this.logger.warn({
         ...logContext,
         event: "retrieval_job_skipped",
-        message: "No successful deals available, skipping retrieval",
+        message: "No eligible deals available, skipping retrieval",
       });
       return [];
     }
@@ -569,7 +569,9 @@ export class RetrievalService {
       })
       .andWhere("deal.metadata -> 'ipfs_pin' ->> 'enabled' = 'true'")
       .andWhere("deal.metadata -> 'ipfs_pin' ->> 'rootCID' IS NOT NULL")
-      .andWhere("deal.cleaned_up = :cleanedUp", { cleanedUp: false });
+      .andWhere("deal.cleaned_up = :cleanedUp", { cleanedUp: false })
+      // The RPC's `latest` view can trail a freshly added piece; the pre-check would read it as not live.
+      .andWhere("deal.updated_at < NOW() - INTERVAL '10 minutes'");
     if (randomDatasetSizes.length > 0) {
       query.andWhere("(deal.metadata -> 'ipfs_pin' ->> 'originalSize')::bigint IN (:...sizes)", {
         sizes: randomDatasetSizes,
