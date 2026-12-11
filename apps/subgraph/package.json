@@ -11,7 +11,7 @@
     "deploy:mainnet": "goldsky subgraph deploy dealbot-mainnet/$VERSION --path ./build",
     "deploy:calibration": "goldsky subgraph deploy dealbot-calibration/$VERSION --path ./build",
     "pretest": "pnpm run codegen",
-    "test": "graph test && node --test scripts/check-networks.test.mjs",
+    "test": "graph test --version 0.6.0 && node --test scripts/check-networks.test.mjs",
     "format": "biome format --write .",
     "format:check": "biome format .",
     "lint": "biome lint --write .",
