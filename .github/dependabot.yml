@@ -13,8 +13,25 @@ updates:
       interval: weekly
     cooldown:
       default-days: 2
+    # graph-cli and matchstick need these exact versions; newer assemblyscript breaks `graph test`
+    ignore:
+      - dependency-name: assemblyscript
+      - dependency-name: "@graphprotocol/graph-ts"
+      - dependency-name: "@graphprotocol/graph-cli"
+      - dependency-name: matchstick-as
     groups:
+      # Upgraded together; listed first because a dependency joins the first group it matches
+      synapse:
+        patterns:
+          - "@filoz/synapse-core"
+          - "@filoz/synapse-sdk"
+          - filecoin-pin
       npm-dependencies:
+        patterns:
+          - "*"
+        # biome minors need biome.json schema updates
+        exclude-patterns:
+          - "@biomejs/biome"
         update-types:
           - minor
           - patch
