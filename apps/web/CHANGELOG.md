@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.2](https://github.com/FilOzone/dealbot/compare/web-v1.4.1...web-v1.4.2) (2026-12-11)
+
+
+### Miscellaneous
+
+* **deps-dev:** update jest-dom to 7.0.1 ([#747](https://github.com/FilOzone/dealbot/issues/747)) ([18b8a08](https://github.com/FilOzone/dealbot/commit/18b8a086710c80ea9cc8c96131b119e60656723b))
+
 ## [1.4.1](https://github.com/FilOzone/dealbot/compare/web-v1.4.0...web-v1.4.1) (2026-11-09)
 
 
