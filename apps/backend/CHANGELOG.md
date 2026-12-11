@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.2](https://github.com/FilOzone/dealbot/compare/backend-v1.15.1...backend-v1.15.2) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** upgrade storage checks to Synapse SDK 3.1.0 ([#784](https://github.com/FilOzone/dealbot/issues/784)) ([92e802b](https://github.com/FilOzone/dealbot/commit/92e802bda2fe888edaf7ccfcddc94f2c8085916e))
+
 ## [1.15.1](https://github.com/FilOzone/dealbot/compare/backend-v1.15.0...backend-v1.15.1) (2026-12-11)
 
 
