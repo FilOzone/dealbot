@@ -921,6 +921,9 @@ describe("JobsService schedule rows", () => {
   });
 
   it("aborts a cleanup handler when pg-boss aborts the job", async () => {
+    // Outside the 07:00/22:00 maintenance windows, which would defer the job instead of running it
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date("2024-01-01T12:00:00Z"));
     service = buildService({});
 
     // pg-boss aborts job.signal when a job outlives its expiration and on graceful shutdown,
