@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.3](https://github.com/FilOzone/dealbot/compare/web-v1.4.2...web-v1.4.3) (2026-12-12)
+
+
+### Miscellaneous
+
+* **deps:** bump the npm-dependencies group across 1 directory with 26 updates ([#803](https://github.com/FilOzone/dealbot/issues/803)) ([53f6808](https://github.com/FilOzone/dealbot/commit/53f68080368ee36b843f56abc55a762bd4724a9b))
+
 ## [1.4.2](https://github.com/FilOzone/dealbot/compare/web-v1.4.1...web-v1.4.2) (2026-12-11)
 
 
