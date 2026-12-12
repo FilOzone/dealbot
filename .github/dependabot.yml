@@ -26,6 +26,10 @@ updates:
           - "@filoz/synapse-core"
           - "@filoz/synapse-sdk"
           - filecoin-pin
+      # Nest packages must share a major, so their majors land in one PR
+      nestjs:
+        patterns:
+          - "@nestjs/*"
       npm-dependencies:
         patterns:
           - "*"
