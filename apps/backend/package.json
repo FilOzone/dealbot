@@ -29,7 +29,7 @@
     "typecheck": "tsc --noEmit --incremental false"
   },
   "dependencies": {
-    "@clickhouse/client": "^1.25.0",
+    "@clickhouse/client": "^1.26.0",
     "@filoz/synapse-core": "0.10.3",
     "@filoz/synapse-sdk": "3.1.0",
     "@ipld/car": "^5.4.7",
@@ -64,7 +64,7 @@
     "rxjs": "^7.8.2",
     "typeorm": "^0.3.28",
     "undici": "^7.21.0",
-    "viem": "^2.58.10"
+    "viem": "^2.58.13"
   },
   "devDependencies": {
     "@biomejs/biome": "catalog:",

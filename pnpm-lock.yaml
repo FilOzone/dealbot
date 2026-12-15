@@ -42,14 +42,14 @@ importers:
   apps/backend:
     dependencies:
       '@clickhouse/client':
-        specifier: ^1.25.0
-        version: 1.25.0
+        specifier: ^1.26.0
+        version: 1.26.0
       '@filoz/synapse-core':
         specifier: 0.10.3
-        version: 0.10.3(typescript@5.9.3)(viem@2.58.10(typescript@5.9.3)(zod@4.4.3))
+        version: 0.10.3(typescript@5.9.3)(viem@2.58.13(typescript@5.9.3)(zod@4.6.7))
       '@filoz/synapse-sdk':
         specifier: 3.1.0
-        version: 3.1.0(typescript@5.9.3)(viem@2.58.10(typescript@5.9.3)(zod@4.4.3))
+        version: 3.1.0(typescript@5.9.3)(viem@2.58.13(typescript@5.9.3)(zod@4.6.7))
       '@ipld/car':
         specifier: ^5.4.7
         version: 5.4.7
@@ -106,7 +106,7 @@ importers:
         version: 4.4.0
       filecoin-pin:
         specifier: 3.0.0
-        version: 3.0.0(encoding@0.1.13)(rollup@4.53.4)(typescript@5.9.3)(webpack@5.104.1(@swc/core@1.16.30)(esbuild@0.27.1))(zod@4.4.3)
+        version: 3.0.0(encoding@0.1.13)(rollup@4.53.4)(typescript@5.9.3)(webpack@5.104.1(@swc/core@1.16.30)(esbuild@0.27.1))(zod@4.6.7)
       helmet:
         specifier: ^8.3.0
         version: 8.3.0
@@ -147,8 +147,8 @@ importers:
         specifier: ^7.21.0
         version: 7.21.0
       viem:
-        specifier: ^2.58.10
-        version: 2.58.10(typescript@5.9.3)(zod@4.4.3)
+        specifier: ^2.58.13
+        version: 2.58.13(typescript@5.9.3)(zod@4.6.7)
     devDependencies:
       '@biomejs/biome':
         specifier: 'catalog:'
@@ -203,7 +203,7 @@ importers:
     dependencies:
       '@filoz/synapse-core':
         specifier: 0.10.1
-        version: 0.10.1(typescript@5.9.3)(viem@2.58.10(typescript@5.9.3)(zod@4.4.3))
+        version: 0.10.1(typescript@5.9.3)(viem@2.58.13(typescript@5.9.3)(zod@4.4.3))
       '@graphprotocol/graph-cli':
         specifier: 0.98.1
         version: 0.98.1(@types/node@25.6.2)(typescript@5.9.3)(zod@4.4.3)
@@ -245,8 +245,8 @@ importers:
         specifier: ^4.4.0
         version: 4.4.0
       lucide-react:
-        specifier: ^1.89.0
-        version: 1.89.0(@types/react@19.3.3)(react@19.3.1)
+        specifier: ^1.91.0
+        version: 1.91.0(@types/react@19.3.3)(react@19.3.1)
       next-themes:
         specifier: ^0.4.6
         version: 0.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -285,8 +285,8 @@ importers:
         specifier: ^16.3.3
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@testing-library/user-event':
-        specifier: ^14.6.14
-        version: 14.6.14(@testing-library/dom@10.4.2)
+        specifier: ^14.6.15
+        version: 14.6.15(@testing-library/dom@10.4.2)
       '@types/react':
         specifier: ^19.3.3
         version: 19.3.3
@@ -493,9 +493,9 @@ packages:
     resolution: {integrity: sha512-zccHj2z2oCCO4yrDiRSlFOxWerGqRiysP7a5jPK6uoI9URKAquwY42Dd/iUP8JWHxEzdRe4TlbvZCo8z1/mhrw==}
     engines: {node: '>= 20.12.0'}
 
-  '@clickhouse/client@1.25.0':
-    resolution: {integrity: sha512-sxoCDlA8iOEGpGrJzl9SeNvG7II6e5kSeo0JI4Mru2QhwhjydWuDEE55ryZg3vIJ0CSJ1bhn9+Xtnuvf1BZT/w==}
-    engines: {node: '>=20'}
+  '@clickhouse/client@1.26.0':
+    resolution: {integrity: sha512-3utFAT/UXuGpiX4TyqOAmaxq+Qt8mi82Fyyt2ZJk9pVGc70UASSVavkVM03Sm4KC0ij1Z6iE4Z/3YbbO1tJI0A==}
+    engines: {node: '>=22'}
 
   '@colors/colors@1.5.0':
     resolution: {integrity: sha512-ooWCrlZP11i8GImSjTHYHLkvFDP48nS4+204nGb1RiX/WXYHmJA2III9/e2DWVabCESdW7hBAEzHRqUn9OUVvQ==}
@@ -1318,6 +1318,9 @@ packages:
   '@noble/hashes@2.5.0':
     resolution: {integrity: sha512-SJV8dKyHXdSX3YveupF9LGoP5fzCZVsB0uC9m30zc0b3/K6yElQq4VKAaCnw06yr2/sznoE7FrBBFRVtiUi7nA==}
     engines: {node: '>= 20.19.0'}
+
+  '@noble/post-quantum@0.4.1':
+    resolution: {integrity: sha512-TRXjvnY9jAFNWbxOx+pKt21BNsCEWKFjMbIKwdx9CQXBudDanpY20EfOcooV7DIsRS/+Mf8D8utpUPjfGrQ8fA==}
 
   '@nodelib/fs.scandir@2.1.5':
     resolution: {integrity: sha512-vq24Bq3ym5HEQm2NKCr3yXDwjc7vTsEThRDnkp2DK9p1uqLR+DHurm/NOTo0KG7HYHU7eppKZj3MyqYuMBf62g==}
@@ -2227,8 +2230,8 @@ packages:
       '@types/react-dom':
         optional: true
 
-  '@testing-library/user-event@14.6.14':
-    resolution: {integrity: sha512-N2IuJHrFLa4uEpVzOqMjwoFJ26PLjbEZnX+8ogaDKRcKyKGb5WviZW4IZ1zOQZJzIZGpB0ESkG4QTjJ4ViiYtA==}
+  '@testing-library/user-event@14.6.15':
+    resolution: {integrity: sha512-f4UV7aw+F+5JjUPQ+sGeNmh6DH5N0Op2RpGkNfkJszC/sWLOIwCNaicdzR0xz5cb1GXbQwz/cWPm8XBmALkcHQ==}
     engines: {node: '>=12', npm: '>=6'}
     peerDependencies:
       '@testing-library/dom': '>=7.21.4'
@@ -4496,8 +4499,8 @@ packages:
     resolution: {integrity: sha512-Jo6dJ04CmSjuznwJSS3pUeWmd/H0ffTlkXXgwZi+eq1UCmqQwCh+eLsYOYCwY991i2Fah4h1BEMCx4qThGbsiA==}
     engines: {node: '>=10'}
 
-  lucide-react@1.89.0:
-    resolution: {integrity: sha512-yBHSg1Axuap6ebaiCNd88ZRE8hEIGyRYiX/4WdXf4bTT5kx/OkDyoILBpB1HaNuA5YvrZXH3A42aeK85mAxV9A==}
+  lucide-react@1.91.0:
+    resolution: {integrity: sha512-v8ouIvdloBZ/EMVvyCNvQ9wipkMRlo0XKEotm8cQdquuZOwfhUdh8WFSdCJpejPrFGC6Pjv2PbFajRVH8oZ7Ug==}
     peerDependencies:
       '@types/react': '*'
       react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
@@ -4856,6 +4859,17 @@ packages:
     peerDependencies:
       typescript: '>=5.4.0'
     peerDependenciesMeta:
+      typescript:
+        optional: true
+
+  ox@0.16.4:
+    resolution: {integrity: sha512-zqQ1ZM3uAe5oJwvkc14e+0++HU4gZwc2svTEqsHxVuBSlF9PQBVc6dIvukac0CaeB7SPaOwjDtmMAO5igq8gPw==}
+    peerDependencies:
+      fastslhdsa: ^0.1.0
+      typescript: '>=5.4.0'
+    peerDependenciesMeta:
+      fastslhdsa:
+        optional: true
       typescript:
         optional: true
 
@@ -6061,8 +6075,8 @@ packages:
   victory-vendor@38.2.0:
     resolution: {integrity: sha512-mgaQhuPudLlQ7EhCNbv2zjcr2NrLlaSB6dbcIk834E0wWuBcic4ROYZ+onNQS0o8MvHGm+RgiD8lyR2RgjH3og==}
 
-  viem@2.58.10:
-    resolution: {integrity: sha512-/jbUhu/aKTMT7E//ooGfW1UH2kcGgs42INvx1+HhsY4DHeGFiom/NU5rI/Fzl01GsMuLaMc/TflEX425AGxe4A==}
+  viem@2.58.13:
+    resolution: {integrity: sha512-EyAq2yJNBdXH7pi3kmpzwEq0cAScNbAj65YqAfF9/8YvckDroqVAaYJQw411mYIiMq37Eo6YMIE2PEW2M4iqHA==}
     peerDependencies:
       mppx: '>=0.17.0'
       typescript: '>=5.0.4'
@@ -6571,7 +6585,7 @@ snapshots:
       fast-wrap-ansi: 0.2.2
       sisteransi: 1.0.5
 
-  '@clickhouse/client@1.25.0': {}
+  '@clickhouse/client@1.26.0': {}
 
   '@colors/colors@1.5.0':
     optional: true
@@ -6716,14 +6730,14 @@ snapshots:
       '@fastify/forwarded': 3.0.1
       ipaddr.js: 2.4.0
 
-  '@filoz/keysmith@0.3.0(viem@2.58.10(typescript@5.9.3)(zod@4.4.3))':
+  '@filoz/keysmith@0.3.0(viem@2.58.13(typescript@5.9.3)(zod@4.6.7))':
     dependencies:
       '@noble/curves': 2.5.0
       '@noble/hashes': 2.5.0
       cborg: 7.0.0
-      viem: 2.58.10(typescript@5.9.3)(zod@4.4.3)
+      viem: 2.58.13(typescript@5.9.3)(zod@4.6.7)
 
-  '@filoz/synapse-core@0.10.1(typescript@5.9.3)(viem@2.58.10(typescript@5.9.3)(zod@4.4.3))':
+  '@filoz/synapse-core@0.10.1(typescript@5.9.3)(viem@2.58.13(typescript@5.9.3)(zod@4.4.3))':
     dependencies:
       dnum: 2.17.0
       iso-web: 3.1.2
@@ -6732,12 +6746,12 @@ snapshots:
       p-locate: 7.0.0
       p-some: 7.0.0
       sync-multihash-sha2: 1.0.0
-      viem: 2.58.10(typescript@5.9.3)(zod@4.4.3)
+      viem: 2.58.13(typescript@5.9.3)(zod@4.4.3)
       zod: 4.4.3
     transitivePeerDependencies:
       - typescript
 
-  '@filoz/synapse-core@0.10.3(typescript@5.9.3)(viem@2.58.10(typescript@5.9.3)(zod@4.4.3))':
+  '@filoz/synapse-core@0.10.3(typescript@5.9.3)(viem@2.58.13(typescript@5.9.3)(zod@4.6.7))':
     dependencies:
       '@hugomrdias/commp-wasm': 0.1.4
       dnum: 2.17.0
@@ -6747,12 +6761,12 @@ snapshots:
       p-locate: 7.0.0
       p-some: 7.0.0
       sync-multihash-sha2: 1.0.0
-      viem: 2.58.10(typescript@5.9.3)(zod@4.4.3)
+      viem: 2.58.13(typescript@5.9.3)(zod@4.6.7)
       zod: 4.4.3
     transitivePeerDependencies:
       - typescript
 
-  '@filoz/synapse-core@0.12.0(typescript@5.9.3)(viem@2.58.10(typescript@5.9.3)(zod@4.4.3))':
+  '@filoz/synapse-core@0.12.0(typescript@5.9.3)(viem@2.58.13(typescript@5.9.3)(zod@4.6.7))':
     dependencies:
       '@hugomrdias/commp-wasm': 0.1.5
       dnum: 2.18.1
@@ -6761,16 +6775,16 @@ snapshots:
       ox: 0.14.67(typescript@5.9.3)(zod@4.6.7)
       p-locate: 7.0.0
       p-some: 7.0.0
-      viem: 2.58.10(typescript@5.9.3)(zod@4.4.3)
+      viem: 2.58.13(typescript@5.9.3)(zod@4.6.7)
       zod: 4.6.7
     transitivePeerDependencies:
       - typescript
 
-  '@filoz/synapse-sdk@3.1.0(typescript@5.9.3)(viem@2.58.10(typescript@5.9.3)(zod@4.4.3))':
+  '@filoz/synapse-sdk@3.1.0(typescript@5.9.3)(viem@2.58.13(typescript@5.9.3)(zod@4.6.7))':
     dependencies:
-      '@filoz/synapse-core': 0.12.0(typescript@5.9.3)(viem@2.58.10(typescript@5.9.3)(zod@4.4.3))
+      '@filoz/synapse-core': 0.12.0(typescript@5.9.3)(viem@2.58.13(typescript@5.9.3)(zod@4.6.7))
       multiformats: 14.0.5
-      viem: 2.58.10(typescript@5.9.3)(zod@4.4.3)
+      viem: 2.58.13(typescript@5.9.3)(zod@4.6.7)
     transitivePeerDependencies:
       - typescript
 
@@ -7858,6 +7872,10 @@ snapshots:
 
   '@noble/hashes@2.5.0': {}
 
+  '@noble/post-quantum@0.4.1':
+    dependencies:
+      '@noble/hashes': 1.8.0
+
   '@nodelib/fs.scandir@2.1.5':
     dependencies:
       '@nodelib/fs.stat': 2.0.5
@@ -8598,7 +8616,7 @@ snapshots:
       '@types/react': 19.3.3
       '@types/react-dom': 19.3.0(@types/react@19.3.3)
 
-  '@testing-library/user-event@14.6.14(@testing-library/dom@10.4.2)':
+  '@testing-library/user-event@14.6.15(@testing-library/dom@10.4.2)':
     dependencies:
       '@testing-library/dom': 10.4.2
 
@@ -8939,6 +8957,11 @@ snapshots:
     optionalDependencies:
       typescript: 5.9.3
       zod: 4.4.3
+
+  abitype@1.2.3(typescript@5.9.3)(zod@4.6.7):
+    optionalDependencies:
+      typescript: 5.9.3
+      zod: 4.6.7
 
   abitype@1.3.0(typescript@5.9.3)(zod@4.4.3):
     optionalDependencies:
@@ -10066,14 +10089,14 @@ snapshots:
       cborg: 6.1.2
       zod: 4.6.6
 
-  filecoin-pin@3.0.0(encoding@0.1.13)(rollup@4.53.4)(typescript@5.9.3)(webpack@5.104.1(@swc/core@1.16.30)(esbuild@0.27.1))(zod@4.4.3):
+  filecoin-pin@3.0.0(encoding@0.1.13)(rollup@4.53.4)(typescript@5.9.3)(webpack@5.104.1(@swc/core@1.16.30)(esbuild@0.27.1))(zod@4.6.7):
     dependencies:
       '@chainsafe/libp2p-noise': 17.0.0
       '@chainsafe/libp2p-yamux': 8.0.1
       '@clack/prompts': 1.5.1
-      '@filoz/keysmith': 0.3.0(viem@2.58.10(typescript@5.9.3)(zod@4.4.3))
-      '@filoz/synapse-core': 0.12.0(typescript@5.9.3)(viem@2.58.10(typescript@5.9.3)(zod@4.4.3))
-      '@filoz/synapse-sdk': 3.1.0(typescript@5.9.3)(viem@2.58.10(typescript@5.9.3)(zod@4.4.3))
+      '@filoz/keysmith': 0.3.0(viem@2.58.13(typescript@5.9.3)(zod@4.6.7))
+      '@filoz/synapse-core': 0.12.0(typescript@5.9.3)(viem@2.58.13(typescript@5.9.3)(zod@4.6.7))
+      '@filoz/synapse-sdk': 3.1.0(typescript@5.9.3)(viem@2.58.13(typescript@5.9.3)(zod@4.6.7))
       '@helia/block-brokers': 5.2.4
       '@helia/interface': 6.2.1
       '@helia/routers': 5.1.1
@@ -10106,10 +10129,11 @@ snapshots:
       pino: 10.4.0
       semver: 7.8.0
       varint: 6.0.0
-      viem: 2.58.10(typescript@5.9.3)(zod@4.4.3)
+      viem: 2.58.13(typescript@5.9.3)(zod@4.6.7)
     transitivePeerDependencies:
       - bufferutil
       - encoding
+      - fastslhdsa
       - mppx
       - rollup
       - supports-color
@@ -11195,7 +11219,7 @@ snapshots:
     dependencies:
       yallist: 4.0.0
 
-  lucide-react@1.89.0(@types/react@19.3.3)(react@19.3.1):
+  lucide-react@1.91.0(@types/react@19.3.3)(react@19.3.1):
     dependencies:
       react: 19.3.1
     optionalDependencies:
@@ -11553,12 +11577,28 @@ snapshots:
     transitivePeerDependencies:
       - zod
 
-  ox@0.14.67(typescript@5.9.3)(zod@4.4.3):
+  ox@0.14.67(typescript@5.9.3)(zod@4.6.7):
     dependencies:
       '@adraffy/ens-normalize': 1.11.1
       '@noble/ciphers': 1.3.0
       '@noble/curves': 1.9.1
       '@noble/hashes': 1.8.2
+      '@scure/bip32': 1.7.0
+      '@scure/bip39': 1.6.0
+      abitype: 1.3.0(typescript@5.9.3)(zod@4.6.7)
+      eventemitter3: 5.0.1
+    optionalDependencies:
+      typescript: 5.9.3
+    transitivePeerDependencies:
+      - zod
+
+  ox@0.16.4(typescript@5.9.3)(zod@4.4.3):
+    dependencies:
+      '@adraffy/ens-normalize': 1.11.1
+      '@noble/ciphers': 1.3.0
+      '@noble/curves': 1.9.1
+      '@noble/hashes': 1.8.2
+      '@noble/post-quantum': 0.4.1
       '@scure/bip32': 1.7.0
       '@scure/bip39': 1.6.0
       abitype: 1.3.0(typescript@5.9.3)(zod@4.4.3)
@@ -11568,12 +11608,13 @@ snapshots:
     transitivePeerDependencies:
       - zod
 
-  ox@0.14.67(typescript@5.9.3)(zod@4.6.7):
+  ox@0.16.4(typescript@5.9.3)(zod@4.6.7):
     dependencies:
       '@adraffy/ens-normalize': 1.11.1
       '@noble/ciphers': 1.3.0
       '@noble/curves': 1.9.1
       '@noble/hashes': 1.8.2
+      '@noble/post-quantum': 0.4.1
       '@scure/bip32': 1.7.0
       '@scure/bip39': 1.6.0
       abitype: 1.3.0(typescript@5.9.3)(zod@4.6.7)
@@ -12821,7 +12862,7 @@ snapshots:
       d3-time: 3.1.1
       d3-timer: 3.0.2
 
-  viem@2.58.10(typescript@5.9.3)(zod@4.4.3):
+  viem@2.58.13(typescript@5.9.3)(zod@4.4.3):
     dependencies:
       '@noble/curves': 1.9.1
       '@noble/hashes': 1.8.0
@@ -12829,12 +12870,31 @@ snapshots:
       '@scure/bip39': 1.6.0
       abitype: 1.2.3(typescript@5.9.3)(zod@4.4.3)
       isows: 1.0.7(ws@8.23.1)
-      ox: 0.14.67(typescript@5.9.3)(zod@4.4.3)
+      ox: 0.16.4(typescript@5.9.3)(zod@4.4.3)
       ws: 8.23.1
     optionalDependencies:
       typescript: 5.9.3
     transitivePeerDependencies:
       - bufferutil
+      - fastslhdsa
+      - utf-8-validate
+      - zod
+
+  viem@2.58.13(typescript@5.9.3)(zod@4.6.7):
+    dependencies:
+      '@noble/curves': 1.9.1
+      '@noble/hashes': 1.8.0
+      '@scure/bip32': 1.7.0
+      '@scure/bip39': 1.6.0
+      abitype: 1.2.3(typescript@5.9.3)(zod@4.6.7)
+      isows: 1.0.7(ws@8.23.1)
+      ox: 0.16.4(typescript@5.9.3)(zod@4.6.7)
+      ws: 8.23.1
+    optionalDependencies:
+      typescript: 5.9.3
+    transitivePeerDependencies:
+      - bufferutil
+      - fastslhdsa
       - utf-8-validate
       - zod
 
