@@ -207,7 +207,7 @@ export class PieceValidationService {
   }
 
   private async readBlocks(pieceBytes: Buffer, signal?: AbortSignal): Promise<SampledBlock[]> {
-    const reader = await CarReader.fromBytes(new Uint8Array(pieceBytes));
+    const reader = await CarReader.fromBytes(pieceBytes);
     const blocks: SampledBlock[] = [];
     for await (const block of reader.blocks()) {
       signal?.throwIfAborted();
